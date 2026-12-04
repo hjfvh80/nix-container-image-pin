@@ -29,8 +29,8 @@
       sha256 = "sha256-w+s/AKowFksDTSLXRfuPWO2WtUYLi29xN/SuwN0Nm9E=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
-      ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:9f048848afa8f2e3730ba9118e7b93ba768ddd96db4330885809d80c34224fe9";
-      sha256 = "sha256-0PvRFEPcBSgKWPMz6Q6xj3COGJibJTgSjFJkiJK6xUk=";
+      ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:ca11fd7343104f8461ad1cc17da3bf47e35e2c4404e9f39878b830d805e96569";
+      sha256 = "sha256-u1SngGAgu+P8z2cVcpnmD9OG4fX84xVLrqdZmsuO6iI=";
     };
     "docker.io/vaultwarden/server:latest" = {
       ref = "docker.io/vaultwarden/server@sha256:f8863ab2519364bfc657144006682a830784e0bb501606d5e34516ee76b60b5c";
@@ -43,8 +43,8 @@
       sha256 = "sha256-HzIVVAvCaeCy2oHtyynKbuwItVA7YV/29WmwSzuF/2E=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
-      ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:bdb823441d84de4332db40e1c30d76b395c9ae7cc8f980e0408e03344eea0006";
-      sha256 = "sha256-3Zmfzm/c+RnuzOJsBJeXZ+Mersl1DQsS3u7KM8yOPVE=";
+      ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:bbab9d61ce03edbd6c512f1547950c33316c108142fc3f8bd7e067a56107c2ff";
+      sha256 = "sha256-XPXBHkQ5PJlSpy0o6dQMOYu1dm0rsw1OqZjlBxk3LY0=";
     };
     "docker.io/hashicorp/http-echo:latest" = {
       ref = "docker.io/hashicorp/http-echo@sha256:3f5c9a5a28daf63a712bbf45f2fa0741be9cd34339ba598a5c13af02959f108d";
@@ -81,8 +81,8 @@
       sha256 = "sha256-ksi9UHcZzYpVWH0/oz0rpAtQ2R132S1Rg0Ryf/0zPGA=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
-      ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:77beaadb187eac279dc9c03c19b835e9a7531292d94adbd3be40835db4cf5acd";
-      sha256 = "sha256-OHPay3Pdlw9nnnGh5FgbCRuKVKC/Qf+81GeWEASxubo=";
+      ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:9810a4ad6621727790d942b285cdc5320614f2b9d6f4f371c05359086c7fb4a8";
+      sha256 = "sha256-0BFQcEHwFhPTJzK/AbSYPjPEXK3RfjBYq7ECqSm/9IE=";
     };
     "docker.io/vaultwarden/server:latest" = {
       ref = "docker.io/vaultwarden/server@sha256:842c902e807d6b9a17213e6d56556d0f6640432abaafc0af375807417b5b22e7";
