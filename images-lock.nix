@@ -1,8 +1,8 @@
 {
   x86_64-linux = {
     "docker.io/jgraph/drawio:latest" = {
-      ref = "docker.io/jgraph/drawio@sha256:a6c51d5dd9a39e7f313d66aa35973790a7ae5923103937177a9ba789866c0235";
-      sha256 = "sha256-ZQkQjRnmpgTjoHb01p8HzNmBimt1Jzu0MWH8S13sUww=";
+      ref = "docker.io/jgraph/drawio@sha256:d733874242e5177b0f5deea1c4949397efd33c2536c79e2ca34b164ecad122e3";
+      sha256 = "sha256-UwLfnSvZ4QFneDo5WhADd68X0lX8pN9EVO9iUrsh+JY=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
       ref = "docker.io/dokuwiki/dokuwiki@sha256:7cb7d5c15c0cdaac786cf253951b7050a5cd03d7198fb07e24a448f3aa011abc";
@@ -63,8 +63,8 @@
       sha256 = "sha256-VOO3r/kpHN+2/G1c+Y5EQ2GBL9/igvFZrICU3xbs9ic=";
     };
     "docker.io/jgraph/drawio:latest" = {
-      ref = "docker.io/jgraph/drawio@sha256:cab8b80e0d7690b7f3207e5a933fbc6b7e5f39e74c354ceae95d307fe5c793d9";
-      sha256 = "sha256-Qnfu0qrtCaeSAb/ZYCULyj8uKr0BIjUiULBWRkwgqEQ=";
+      ref = "docker.io/jgraph/drawio@sha256:0566281b29bf82c8ccba3e289b81003b7e2e711f78e3c85eab688f06cc7c469d";
+      sha256 = "sha256-0lNZX6cvVU6GSFqD9EIv2BWoHrsUQ6C1l8lnT6qtKdE=";
     };
     "docker.io/stirlingtools/stirling-pdf:latest" = {
       ref = "docker.io/stirlingtools/stirling-pdf@sha256:8114dde41cdabeeeda38626dbb0e4410ae80a779e2214a9e48276f2468fc811f";
