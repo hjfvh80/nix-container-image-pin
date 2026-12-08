@@ -5,8 +5,8 @@
       sha256 = "sha256-UwLfnSvZ4QFneDo5WhADd68X0lX8pN9EVO9iUrsh+JY=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
-      ref = "docker.io/dokuwiki/dokuwiki@sha256:7cb7d5c15c0cdaac786cf253951b7050a5cd03d7198fb07e24a448f3aa011abc";
-      sha256 = "sha256-jJb7Kt8gpOu7FXp6KOgMvNxK8e3gLo+rBhh2X+tl/SU=";
+      ref = "docker.io/dokuwiki/dokuwiki@sha256:92cb84a1a141e9a73a0573ee2e252762e6bf25653e7eb87a5f966c94b794f3fd";
+      sha256 = "sha256-DBsy9auJYQYrNX89kDRUC7DcFbL76rAzlb5TmFFEO/A=";
     };
     "docker.io/pihole/pihole:latest" = {
       ref = "docker.io/pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb";
@@ -55,8 +55,8 @@
       sha256 = "sha256-CuSARM+VRG9Wz4i5Zh2TRD11tOkwQpGnXZO5bW8QRE8=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
-      ref = "docker.io/dokuwiki/dokuwiki@sha256:ce5280a6e1f0f8163a8f0c67ec0830280a15d30268d3c24a2da5cabdc3bdd614";
-      sha256 = "sha256-rhGz0UL6agHl1c30MeS/A1f+R/tL3aQMVRfCs4qI6q8=";
+      ref = "docker.io/dokuwiki/dokuwiki@sha256:fe9f60bfaa4da1aed18364431d149116bb3a34370cb6945b26f3ebd2e39c3999";
+      sha256 = "sha256-HZsCAv+J74qCDYyVH2FUt5Vx2yvOH5JiPJOQGzCYuJ8=";
     };
     "docker.io/rcourtman/pulse:latest" = {
       ref = "docker.io/rcourtman/pulse@sha256:076755191049a03474880836d0a7d34f7df77cd46f2d12c55790df987a745e30";
