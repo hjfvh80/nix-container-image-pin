@@ -13,8 +13,8 @@
       sha256 = "sha256-6611S8X9rYJ+Q4OtZrCakvfkZ2rOm0Pm1XIFgPvhAkA=";
     };
     "docker.io/fnsys/dockhand:latest" = {
-      ref = "docker.io/fnsys/dockhand@sha256:4fc7b647efeb709d02fc8f357c3e4ea87daff82bd93929b3e8bb8530b76701ff";
-      sha256 = "sha256-vb81GrMtsqBC+OxVe7DkhHjzZ9P9x0L+ZhC0l1di9Ss=";
+      ref = "docker.io/fnsys/dockhand@sha256:003b8e6a063103b7ebf4d231ca7a65a12dc074b5f40769ca6ee6551951de5b1d";
+      sha256 = "sha256-8c/Lof/yQ6m4kAK1v/b6OkV8oU0fiWA46p24Y31DkJg=";
     };
     "docker.io/stirlingtools/stirling-pdf:latest" = {
       ref = "docker.io/stirlingtools/stirling-pdf@sha256:d7ff3898302c226e2ff98668681c8dd158ecd248f35f2e36327bbeb772146f8a";
@@ -39,8 +39,8 @@
   };
   aarch64-linux = {
     "docker.io/fnsys/dockhand:latest" = {
-      ref = "docker.io/fnsys/dockhand@sha256:f926dc455779b045b0c0a1b72e120ee16a6c9e0e2c59f5f949ca51ec1c60cf0f";
-      sha256 = "sha256-HzIVVAvCaeCy2oHtyynKbuwItVA7YV/29WmwSzuF/2E=";
+      ref = "docker.io/fnsys/dockhand@sha256:8f91a21c70d06987219b29d69cf8acda39d6fd6f8b3f4cc83348cdf55ddd19f5";
+      sha256 = "sha256-sWEc7nG4b9cmpgbEchSzAVUB0H6rT/tp5H4EpZS6WCI=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
       ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:bbab9d61ce03edbd6c512f1547950c33316c108142fc3f8bd7e067a56107c2ff";
