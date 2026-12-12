@@ -7,3 +7,4 @@ docker.io/hashicorp/http-echo:latest
 docker.io/rcourtman/pulse:latest
 docker.io/stirlingtools/stirling-pdf:latest
 docker.io/vaultwarden/server:latest
+docker.io/cdalvaro/docker-salt-master:latest
