@@ -5,8 +5,8 @@
       sha256 = "sha256-c8qWY9bv2R6ebGJCCaTl/REQjppDdObczoTIzHlID1s=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
-      ref = "docker.io/dokuwiki/dokuwiki@sha256:92cb84a1a141e9a73a0573ee2e252762e6bf25653e7eb87a5f966c94b794f3fd";
-      sha256 = "sha256-DBsy9auJYQYrNX89kDRUC7DcFbL76rAzlb5TmFFEO/A=";
+      ref = "docker.io/dokuwiki/dokuwiki@sha256:1be0891f368262cc753dd42d15d52ebb468aefb5f901ff85598c136dc0ad940c";
+      sha256 = "sha256-P5LS5cwP1NlbVHyk/0Px8zo1beXLBrI3wsockZsYg1Y=";
     };
     "docker.io/pihole/pihole:latest" = {
       ref = "docker.io/pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb";
@@ -21,8 +21,8 @@
       sha256 = "sha256-8c/Lof/yQ6m4kAK1v/b6OkV8oU0fiWA46p24Y31DkJg=";
     };
     "docker.io/stirlingtools/stirling-pdf:latest" = {
-      ref = "docker.io/stirlingtools/stirling-pdf@sha256:7548b651caf3cffb3b4f93dbafb958fafea1f9e525383646d0bb627b9790f02f";
-      sha256 = "sha256-7Er/9ZHZkU9BqO2hIwtx/onGxaYvfEvepvCXSpfnqno=";
+      ref = "docker.io/stirlingtools/stirling-pdf@sha256:2ca1429d6ed492578c0eb8c19853f125e0cb4f175197afd083336d12b59d1351";
+      sha256 = "sha256-nweHUeqQJ6CiXUClZlaOvv9qmz2vmHdK+v2+Y5UEwUo=";
     };
     "docker.io/hashicorp/http-echo:latest" = {
       ref = "docker.io/hashicorp/http-echo@sha256:2c213d6c05a0f68adfe9c7fe1a78a314e5c4fee783e2ee8592d49f10d0c4513f";
@@ -63,8 +63,8 @@
       sha256 = "sha256-CuSARM+VRG9Wz4i5Zh2TRD11tOkwQpGnXZO5bW8QRE8=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
-      ref = "docker.io/dokuwiki/dokuwiki@sha256:fe9f60bfaa4da1aed18364431d149116bb3a34370cb6945b26f3ebd2e39c3999";
-      sha256 = "sha256-HZsCAv+J74qCDYyVH2FUt5Vx2yvOH5JiPJOQGzCYuJ8=";
+      ref = "docker.io/dokuwiki/dokuwiki@sha256:813fe602cad4445fd9fd6a0e4f81880e8af7f41847250781f79c06f5fff22472";
+      sha256 = "sha256-CcEtoItCUWTH6xmMepG4kzuaVK3GAoeKiv7pXXwRVgI=";
     };
     "docker.io/rcourtman/pulse:latest" = {
       ref = "docker.io/rcourtman/pulse@sha256:076755191049a03474880836d0a7d34f7df77cd46f2d12c55790df987a745e30";
@@ -75,8 +75,8 @@
       sha256 = "sha256-UIbI57B70oBesbVvO/G5ByqDTilYBJpHQsigQJMumxA=";
     };
     "docker.io/stirlingtools/stirling-pdf:latest" = {
-      ref = "docker.io/stirlingtools/stirling-pdf@sha256:68a7585e8145b424c012c32ec5fd1e5fc00aa7e3dc0721a34fec7bd78f24b09f";
-      sha256 = "sha256-zwikngVLZomSbJ/fSfAUOekQEpyW0ejggpcR/TjlJzc=";
+      ref = "docker.io/stirlingtools/stirling-pdf@sha256:b0d6421d5dfef5b12dbd3d4e1bb1098a2f9e5c237155f8ec3f650129281e80a7";
+      sha256 = "sha256-O8MZAy0jHNm7e2LCZPVKmQkYZF1m2NqOa76P0s/bHV0=";
     };
     "docker.io/vaultwarden/server:latest" = {
       ref = "docker.io/vaultwarden/server@sha256:2c45fafac6673687cfd50408c537e966d89fa6c53f21dc6de6a4ff5c2a175630";
