@@ -5,20 +5,20 @@
       sha256 = "sha256-/NsiDdUIAPPjDcoOzhsVAD0LUmcRUEqklbJswioU4k4=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
-      ref = "docker.io/dokuwiki/dokuwiki@sha256:8e9ec7e6109c0a18d6e1db242db09daff63e75d5bf8fd9e4beccf2d93997ed96";
-      sha256 = "sha256-oZWXmXWL9OomIutcf0BjmGRAYd5LXzfdhNZMIQOpSao=";
+      ref = "docker.io/dokuwiki/dokuwiki@sha256:2486b65cad78dd835c2d9b2a5112ac47b997a4b96cdb08871001401c22af0480";
+      sha256 = "sha256-T3X2ahsUWSPwUaiIdq93NaDUSbq4TTxwfR2/FgMHeT0=";
     };
     "docker.io/pihole/pihole:latest" = {
       ref = "docker.io/pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb";
       sha256 = "sha256-6611S8X9rYJ+Q4OtZrCakvfkZ2rOm0Pm1XIFgPvhAkA=";
     };
     "docker.io/cdalvaro/docker-salt-master:latest" = {
-      ref = "docker.io/cdalvaro/docker-salt-master@sha256:27f4608c116f72b89a1c0f28afb7745debc42bc54f05bcec672e6818dce0bb16";
-      sha256 = "sha256-0VoES+O7iSV/POaCgi6WJrdVArZQar3zNw5BSwL7Gnc=";
+      ref = "docker.io/cdalvaro/docker-salt-master@sha256:d3582aad60e38c7714a8dee14ba6a2d6a77b6a836691fb9bd2eeea81e14535e5";
+      sha256 = "sha256-DRDRlksCKznVeRCpgS49qnxYfD0ch1pJLsmJ4gDDfx8=";
     };
     "docker.io/fnsys/dockhand:latest" = {
-      ref = "docker.io/fnsys/dockhand@sha256:003b8e6a063103b7ebf4d231ca7a65a12dc074b5f40769ca6ee6551951de5b1d";
-      sha256 = "sha256-8c/Lof/yQ6m4kAK1v/b6OkV8oU0fiWA46p24Y31DkJg=";
+      ref = "docker.io/fnsys/dockhand@sha256:ac7f4dc10c16e420d3b4b914b551d7d772ca8f6a5b20ef8bd3083a1d33223aa9";
+      sha256 = "sha256-uaml93baJBbLxQFnzG/X5FxB+j/i/3Qp2YtzazxgYLs=";
     };
     "docker.io/stirlingtools/stirling-pdf:latest" = {
       ref = "docker.io/stirlingtools/stirling-pdf@sha256:2ca1429d6ed492578c0eb8c19853f125e0cb4f175197afd083336d12b59d1351";
@@ -43,12 +43,12 @@
   };
   aarch64-linux = {
     "docker.io/cdalvaro/docker-salt-master:latest" = {
-      ref = "docker.io/cdalvaro/docker-salt-master@sha256:e2e91278c0f885bc049e099bd3e0574915c9665de580d1d0bc6d368cfd4dc1ce";
-      sha256 = "sha256-S60Pcl4z8cDjMujTCKJfNM9Nn26rUqFmw0K2ArN9aLo=";
+      ref = "docker.io/cdalvaro/docker-salt-master@sha256:f693b7b2313f017823558695ca8741f480baa382a039de1e3710ffb60c45bd2f";
+      sha256 = "sha256-jROS9N2OYK45Ja6Lto3GaDDHZTrSsRk3mQ9kqPBeWmA=";
     };
     "docker.io/fnsys/dockhand:latest" = {
-      ref = "docker.io/fnsys/dockhand@sha256:8f91a21c70d06987219b29d69cf8acda39d6fd6f8b3f4cc83348cdf55ddd19f5";
-      sha256 = "sha256-sWEc7nG4b9cmpgbEchSzAVUB0H6rT/tp5H4EpZS6WCI=";
+      ref = "docker.io/fnsys/dockhand@sha256:f59477f016ef8c4eb0d580907fd336112b87d3f2f2c78f2156871c8236daf93c";
+      sha256 = "sha256-S0wQPdcSgAxRINzF4r09IyLTBD1ukN0swTmac0h+IrQ=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
       ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:bbab9d61ce03edbd6c512f1547950c33316c108142fc3f8bd7e067a56107c2ff";
