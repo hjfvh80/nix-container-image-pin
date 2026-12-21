@@ -1,16 +1,16 @@
 {
   x86_64-linux = {
     "docker.io/jgraph/drawio:latest" = {
-      ref = "docker.io/jgraph/drawio@sha256:a2178d0a336a8332c8c37cb9c7946653a46bd5d74367a6ce1a05be5500948d62";
-      sha256 = "sha256-/NsiDdUIAPPjDcoOzhsVAD0LUmcRUEqklbJswioU4k4=";
+      ref = "docker.io/jgraph/drawio@sha256:12bd1b95c6af7a3a6ba15f83043f6c0e23f1fc05ff98ebfe3ac52427e11b85ec";
+      sha256 = "sha256-kX9J5tyW8UiwHFYQSUY0erJdfYbV80VahKgi1nb4btY=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
       ref = "docker.io/dokuwiki/dokuwiki@sha256:2486b65cad78dd835c2d9b2a5112ac47b997a4b96cdb08871001401c22af0480";
       sha256 = "sha256-T3X2ahsUWSPwUaiIdq93NaDUSbq4TTxwfR2/FgMHeT0=";
     };
     "docker.io/pihole/pihole:latest" = {
-      ref = "docker.io/pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb";
-      sha256 = "sha256-6611S8X9rYJ+Q4OtZrCakvfkZ2rOm0Pm1XIFgPvhAkA=";
+      ref = "docker.io/pihole/pihole@sha256:3d4c14d3961100456153e97666f25efe873e1762a097c72f9e7cdb8625b6900b";
+      sha256 = "sha256-sJiNWh6jjUpKKqj7YiN8jpo0HzOU2uf6RYoRRlUR9O8=";
     };
     "docker.io/cdalvaro/docker-salt-master:latest" = {
       ref = "docker.io/cdalvaro/docker-salt-master@sha256:d3582aad60e38c7714a8dee14ba6a2d6a77b6a836691fb9bd2eeea81e14535e5";
@@ -37,8 +37,8 @@
       sha256 = "sha256-u1SngGAgu+P8z2cVcpnmD9OG4fX84xVLrqdZmsuO6iI=";
     };
     "docker.io/vaultwarden/server:latest" = {
-      ref = "docker.io/vaultwarden/server@sha256:f8863ab2519364bfc657144006682a830784e0bb501606d5e34516ee76b60b5c";
-      sha256 = "sha256-217liZimF5TNjj8+jSVCuSFPmpd1kJVsYDiKWFcxChg=";
+      ref = "docker.io/vaultwarden/server@sha256:95bb647cb333f6f7dfa6732532368f837fd857eb64410c63308dc5364dbf82ab";
+      sha256 = "sha256-a3YU01JMsWITievGC69skt3zAteSmvGQu225KkUoPvQ=";
     };
   };
   aarch64-linux = {
@@ -59,8 +59,8 @@
       sha256 = "sha256-pqWruKiBLstA73d2cnfDm5KqMU4evSWCmVPm9n6Q54k=";
     };
     "docker.io/pihole/pihole:latest" = {
-      ref = "docker.io/pihole/pihole@sha256:13089e5c4d33c5cd8eb7b011949a380145f3ff1405dea24c81dd54dcb255b792";
-      sha256 = "sha256-CuSARM+VRG9Wz4i5Zh2TRD11tOkwQpGnXZO5bW8QRE8=";
+      ref = "docker.io/pihole/pihole@sha256:9834e31efea17a83073ad093cea1b5065610c2144738d7e64a01527baebc30c3";
+      sha256 = "sha256-n8Spzr6nAl4xybeqo+IujjH/7ujrFEn1oz46sPuzBHk=";
     };
     "docker.io/dokuwiki/dokuwiki:stable" = {
       ref = "docker.io/dokuwiki/dokuwiki@sha256:ba29ac2e65c234fb2d71db1c07ba8a70f323c5d9f0c0ab85c7242381e8c18d84";
@@ -71,46 +71,46 @@
       sha256 = "sha256-VOO3r/kpHN+2/G1c+Y5EQ2GBL9/igvFZrICU3xbs9ic=";
     };
     "docker.io/jgraph/drawio:latest" = {
-      ref = "docker.io/jgraph/drawio@sha256:20bf2360cc90c5fe490f720ab23db69bd546b616fae7990f526102d51f41e415";
-      sha256 = "sha256-yzHlWOpYCf+qtGWty6qhp8WTwR94SG3b5epBcz6aVu4=";
+      ref = "docker.io/jgraph/drawio@sha256:0c5df478f5fdd98b11a15068cc1df036681d634cc373f29d588ef532d251f717";
+      sha256 = "sha256-Ah71C++OUpc87IkZ0AqI42xZmpHCxrc9VUSl9UaNawo=";
     };
     "docker.io/stirlingtools/stirling-pdf:latest" = {
       ref = "docker.io/stirlingtools/stirling-pdf@sha256:b0d6421d5dfef5b12dbd3d4e1bb1098a2f9e5c237155f8ec3f650129281e80a7";
       sha256 = "sha256-O8MZAy0jHNm7e2LCZPVKmQkYZF1m2NqOa76P0s/bHV0=";
     };
     "docker.io/vaultwarden/server:latest" = {
-      ref = "docker.io/vaultwarden/server@sha256:2c45fafac6673687cfd50408c537e966d89fa6c53f21dc6de6a4ff5c2a175630";
-      sha256 = "sha256-mpfeBw91dmERNmiJqcZZCDYP+cnhOTalp/05cPiwx70=";
+      ref = "docker.io/vaultwarden/server@sha256:7ec6641bf4360542ea5fced9b8bab8a2a1eedd8911682609f047dde979271129";
+      sha256 = "sha256-MBmVJjdy9WQWOZ4Gvu9LMr0pitUWPLHzWG97X0Fwus8=";
     };
   };
   armv7l-linux = {
     "docker.io/pihole/pihole:latest" = {
-      ref = "docker.io/pihole/pihole@sha256:94f6830278620129df2b0caa8fc10dc05c52e5df127054d702d4460cf9f4d3c0";
-      sha256 = "sha256-ksi9UHcZzYpVWH0/oz0rpAtQ2R132S1Rg0Ryf/0zPGA=";
+      ref = "docker.io/pihole/pihole@sha256:3ff7400f95b4abb5e3ce505d5f8d968992adda1a132f6d755f9cdbabedaae44b";
+      sha256 = "sha256-OeW3xYrGsErGafM+pnFocTPIM48NEYmdchOvWdU1U0A=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
       ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:9810a4ad6621727790d942b285cdc5320614f2b9d6f4f371c05359086c7fb4a8";
       sha256 = "sha256-0BFQcEHwFhPTJzK/AbSYPjPEXK3RfjBYq7ECqSm/9IE=";
     };
     "docker.io/vaultwarden/server:latest" = {
-      ref = "docker.io/vaultwarden/server@sha256:842c902e807d6b9a17213e6d56556d0f6640432abaafc0af375807417b5b22e7";
-      sha256 = "sha256-R8Z3EEnP3TUgk2D1Jj/ajn9QG1OS2y5heEJQiBCiDlU=";
+      ref = "docker.io/vaultwarden/server@sha256:05a3fc483a5e4bf6dace6c0a8e21f451e061380f38c4f6578dba95410e19e1e1";
+      sha256 = "sha256-Sm4ELPqd/3M7ZVwYLG9GzISrcmpBm6I3Mwi1/sYRN04=";
     };
   };
   armv6l-linux = {
     "docker.io/vaultwarden/server:latest" = {
-      ref = "docker.io/vaultwarden/server@sha256:8750c4eef3ac0c3f3020280c9de6b4e177db670919e462cfe9401010340e48d3";
-      sha256 = "sha256-/HFSKVtfU3NgNFDj6qSaiQ3S4XqNkC6la5hLuw4dn6E=";
+      ref = "docker.io/vaultwarden/server@sha256:e06165fbc29800c9fe5be3d62ea4ced3b61cd4e8eac902fce541e0bb1807748b";
+      sha256 = "sha256-yepOnujT3ZqW/3w2LrjwSf4p4Bv03wSfIp9O2UhCRpY=";
     };
     "docker.io/pihole/pihole:latest" = {
-      ref = "docker.io/pihole/pihole@sha256:f68ce903dd1e4c281c8a45446276e34616b7ef0942c67ecfd9e237a57a8db98a";
-      sha256 = "sha256-rOnQoP42e4oEbWiE/bueJHzdvCCUzL0uTZ42U2xVM9A=";
+      ref = "docker.io/pihole/pihole@sha256:e6283e5e3a5285dd2791a5117163ad39d644432a384ea2b74dca10d95d23da46";
+      sha256 = "sha256-7O2m2Ml/0O55Vw6pyeo6FhyqtOIeidN5G8hcxSe7shc=";
     };
   };
   i686-linux = {
     "docker.io/pihole/pihole:latest" = {
-      ref = "docker.io/pihole/pihole@sha256:cd9f8021f02a492ee2b77f705197adebb131555351a84c619ba82b8a3cad6120";
-      sha256 = "sha256-Mv8f1W0rITu1zTF2mDPtRqFX6ScS9SAadHEyvAmKXo8=";
+      ref = "docker.io/pihole/pihole@sha256:df2d84134f512ea007c249a5145255ad6ec23a6f0be75bf56c5914ec8d958737";
+      sha256 = "sha256-6lOjIDytvhL7ivXzmw1OUexha/x1g2fifPGrdgcJqWQ=";
     };
   };
 }
