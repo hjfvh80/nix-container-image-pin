@@ -13,8 +13,8 @@
       sha256 = "sha256-sJiNWh6jjUpKKqj7YiN8jpo0HzOU2uf6RYoRRlUR9O8=";
     };
     "docker.io/cdalvaro/docker-salt-master:latest" = {
-      ref = "docker.io/cdalvaro/docker-salt-master@sha256:2ed22c02852188834191f24af4a261e7c77db9f0e3bc8c00820f03e03b3e1ba6";
-      sha256 = "sha256-cYu3amdOcnSpeXCfya7RaaJsUagV5OfFkC3cIYdi7uM=";
+      ref = "docker.io/cdalvaro/docker-salt-master@sha256:5f6079a02fad141a0c71cb3c8dc088ae90796b80ecf30e12030c18429609d2e0";
+      sha256 = "sha256-yPsN9gxPOfXoVaov28mSDmM089OCasamd/BHa8T29E4=";
     };
     "docker.io/fnsys/dockhand:latest" = {
       ref = "docker.io/fnsys/dockhand@sha256:ac7f4dc10c16e420d3b4b914b551d7d772ca8f6a5b20ef8bd3083a1d33223aa9";
@@ -29,8 +29,8 @@
       sha256 = "sha256-hgVSU8/NXqWtZ/YYOKIFz7DHoH0592qxAi2ljwCSgOM=";
     };
     "docker.io/rcourtman/pulse:latest" = {
-      ref = "docker.io/rcourtman/pulse@sha256:58ef39225c0c9d267c1af12a57c38b4d0c86917908af7aabf911452850862fc8";
-      sha256 = "sha256-CSWbUE8ldu71DgO7mR+oJ7j9pXluR6u8TUtMjXAdF8Q=";
+      ref = "docker.io/rcourtman/pulse@sha256:2a58c21b3b5842d5904f9ec4fc5ad2717aca01e5b7251e4c83b96a708f1694f9";
+      sha256 = "sha256-kwCAcF/FHMnjbWGISxyBXC+5ENomGTZws/WulSqr64s=";
     };
     "docker.io/lmscommunity/lyrionmusicserver:stable" = {
       ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:30ddaa8c8cf458e5d450e2cde731b66df1b6c1bab23254a7c522bb24bca83dc0";
@@ -43,8 +43,8 @@
   };
   aarch64-linux = {
     "docker.io/cdalvaro/docker-salt-master:latest" = {
-      ref = "docker.io/cdalvaro/docker-salt-master@sha256:c431ff0d7e842822d8fe2ad5bd4fbca92afd215a1a4be571d9796342bb4314a7";
-      sha256 = "sha256-3japbN1GS5nS5lHYKZgDJpPdTQyYCNm8L2/LH2nH9/w=";
+      ref = "docker.io/cdalvaro/docker-salt-master@sha256:c2c9eb8bfcb4e9fadaf873415ad0c54ab20a2486c0358b780be7724cf0e1a8b9";
+      sha256 = "sha256-QnPSvxtO+LnZgIz8RcHXY/r/aC3QfKbaIcBK5IlFDhI=";
     };
     "docker.io/fnsys/dockhand:latest" = {
       ref = "docker.io/fnsys/dockhand@sha256:f59477f016ef8c4eb0d580907fd336112b87d3f2f2c78f2156871c8236daf93c";
@@ -67,8 +67,8 @@
       sha256 = "sha256-RHVjRleiQ2EGGPtlbVkYhVF/ZTvCISmNdI0H3DNp8/s=";
     };
     "docker.io/rcourtman/pulse:latest" = {
-      ref = "docker.io/rcourtman/pulse@sha256:070f9840812a9ce2cb3314d4f96a7aa0f28a59b8584ba10c86eef45eaaf5237d";
-      sha256 = "sha256-rUXiSEhb4PUAlnM6n1cwrb6fRsYLwk/Eyvrg69t7w4A=";
+      ref = "docker.io/rcourtman/pulse@sha256:a737ef284ac868733b7b29223ddf6e9325e656e61aefcaa563a235a0daedecbb";
+      sha256 = "sha256-R5rBYm7OFUWbiibYb0VVaTgYc2Gc1LehESUfLMyitl4=";
     };
     "docker.io/jgraph/drawio:latest" = {
       ref = "docker.io/jgraph/drawio@sha256:2c23280c417c52f324a833da0b3eeb9ea9d22e3538a4017fe0c2cc20fce78b3a";
