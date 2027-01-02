@@ -13,8 +13,8 @@
       sha256 = "sha256-sJiNWh6jjUpKKqj7YiN8jpo0HzOU2uf6RYoRRlUR9O8=";
     };
     "docker.io/cdalvaro/docker-salt-master:latest" = {
-      ref = "docker.io/cdalvaro/docker-salt-master@sha256:5f6079a02fad141a0c71cb3c8dc088ae90796b80ecf30e12030c18429609d2e0";
-      sha256 = "sha256-yPsN9gxPOfXoVaov28mSDmM089OCasamd/BHa8T29E4=";
+      ref = "docker.io/cdalvaro/docker-salt-master@sha256:708b981af07db9b92231abcf54b1f17752c53a5938b7c84f57dc4ecb88b6be91";
+      sha256 = "sha256-VGIc+xxzmnKwOEHJHKFqsJpn9NIiTDauhHet4zN0Qlk=";
     };
     "docker.io/fnsys/dockhand:latest" = {
       ref = "docker.io/fnsys/dockhand@sha256:ac7f4dc10c16e420d3b4b914b551d7d772ca8f6a5b20ef8bd3083a1d33223aa9";
@@ -43,8 +43,8 @@
   };
   aarch64-linux = {
     "docker.io/cdalvaro/docker-salt-master:latest" = {
-      ref = "docker.io/cdalvaro/docker-salt-master@sha256:c2c9eb8bfcb4e9fadaf873415ad0c54ab20a2486c0358b780be7724cf0e1a8b9";
-      sha256 = "sha256-QnPSvxtO+LnZgIz8RcHXY/r/aC3QfKbaIcBK5IlFDhI=";
+      ref = "docker.io/cdalvaro/docker-salt-master@sha256:f2395b5b47530be21f200ea023b30997d280c944ed94cc6e2c514f3955b203e0";
+      sha256 = "sha256-taERJmdE9sjAoS9kisiQ0QmxblZmRejMMXbIivsY2TY=";
     };
     "docker.io/fnsys/dockhand:latest" = {
       ref = "docker.io/fnsys/dockhand@sha256:f59477f016ef8c4eb0d580907fd336112b87d3f2f2c78f2156871c8236daf93c";
