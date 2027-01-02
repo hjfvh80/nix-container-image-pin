@@ -8,3 +8,5 @@ docker.io/rcourtman/pulse:latest
 docker.io/stirlingtools/stirling-pdf:latest
 docker.io/vaultwarden/server:latest
 docker.io/cdalvaro/docker-salt-master:latest
+ghcr.io/finsys/hawser:latest
+ghcr.io/trailro/hass-remote-integration:latest
