@@ -4,6 +4,14 @@
       ref = "docker.io/jgraph/drawio@sha256:b69dc88e364c1e7d04ec003a2f1aa80bb6a7530f6dd09c1c7f1b45f16e1f743f";
       sha256 = "sha256-mxuB+cAEuawpmsRKwG2+NWg/nVBXCjp5k+sD+yJk/mo=";
     };
+    "ghcr.io/trailro/hass-remote-integration:latest" = {
+      ref = "ghcr.io/trailro/hass-remote-integration@sha256:6af09975d11a64c9d77aae68f89fcd3f9f88fc1a9dafb0493276669dff86b837";
+      sha256 = "sha256-PavfRcAhyfqkSQGyNTjLV9wejpx4zMsGuYQuToeD8+8=";
+    };
+    "ghcr.io/finsys/hawser:latest" = {
+      ref = "ghcr.io/finsys/hawser@sha256:050ac29a8df61f4f8553afdb5e46d060d9a0ccb2d13f240ad3c053bed22984da";
+      sha256 = "sha256-SmyGW/93XpS6cuA3gqAhJ2J6/9ykMY6qSiyYmlRY28s=";
+    };
     "docker.io/dokuwiki/dokuwiki:stable" = {
       ref = "docker.io/dokuwiki/dokuwiki@sha256:e151f37c7d4e9e0a8392d0ad86b38136fa6eee751ea0c019c2d1bd1dc8b99ea0";
       sha256 = "sha256-PRHmL/i1pAWyX8bJjGICQkPjpo42nJQPV+fNlMQ85Pk=";
@@ -54,6 +62,10 @@
       ref = "docker.io/lmscommunity/lyrionmusicserver@sha256:722a6c47519a9ebb5cbf0f26ad6cbd0795e687c5f62fd589eef7b8bdf844c3e6";
       sha256 = "sha256-0ajSHy46iZjSFNONV8koAE2vsDhIHljlX+x+jV7nKXc=";
     };
+    "ghcr.io/trailro/hass-remote-integration:latest" = {
+      ref = "ghcr.io/trailro/hass-remote-integration@sha256:8b6c83fb299f5dd7e68822ee62aceadeb4d1e69ca8a6a7f7a3ad67afffbcc2b0";
+      sha256 = "sha256-VV65sfV4EkA43Cs95C4UkHub3YduZ46j/Cf+Eq+UMN8=";
+    };
     "docker.io/hashicorp/http-echo:latest" = {
       ref = "docker.io/hashicorp/http-echo@sha256:3f5c9a5a28daf63a712bbf45f2fa0741be9cd34339ba598a5c13af02959f108d";
       sha256 = "sha256-pqWruKiBLstA73d2cnfDm5KqMU4evSWCmVPm9n6Q54k=";
@@ -82,8 +94,16 @@
       ref = "docker.io/vaultwarden/server@sha256:7ec6641bf4360542ea5fced9b8bab8a2a1eedd8911682609f047dde979271129";
       sha256 = "sha256-MBmVJjdy9WQWOZ4Gvu9LMr0pitUWPLHzWG97X0Fwus8=";
     };
+    "ghcr.io/finsys/hawser:latest" = {
+      ref = "ghcr.io/finsys/hawser@sha256:700f097c873e9db3f7ef52316823bcff39bfb2c4c1dba826f51da7f94e4eb895";
+      sha256 = "sha256-+TkKOaJg90H6S0Xp+ovGO4H2aBTV5cW3e9YHD+c8H9k=";
+    };
   };
   armv7l-linux = {
+    "ghcr.io/finsys/hawser:latest" = {
+      ref = "ghcr.io/finsys/hawser@sha256:2ec7ca3747c7564e97438d3d3c2cb9f33fb849e1c87e5b9ce05cb2a463b382ff";
+      sha256 = "sha256-gjt9jPvZwwzu0ZMNyAiS1Mg6gFwGr2yinmmg7vUOS0s=";
+    };
     "docker.io/pihole/pihole:latest" = {
       ref = "docker.io/pihole/pihole@sha256:3ff7400f95b4abb5e3ce505d5f8d968992adda1a132f6d755f9cdbabedaae44b";
       sha256 = "sha256-OeW3xYrGsErGafM+pnFocTPIM48NEYmdchOvWdU1U0A=";
